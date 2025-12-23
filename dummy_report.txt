@@ -1,0 +1,4 @@
+This is a dummy medical report for testing purposes.
+Patient: John Doe
+Date: 2023-10-27
+Diagnosis: Healthy
